@@ -1,0 +1,11 @@
+name: messenger_server
+description: WebSocket server for messenger app
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
+
+dependencies: {}
+
+dev_dependencies:
+  lints: ^3.0.0

@@ -1,0 +1,21 @@
+{
+  "roots": [
+    "messenger_server"
+  ],
+  "packages": [
+    {
+      "name": "messenger_server",
+      "version": "1.0.0",
+      "dependencies": [],
+      "devDependencies": [
+        "lints"
+      ]
+    },
+    {
+      "name": "lints",
+      "version": "3.0.0",
+      "dependencies": []
+    }
+  ],
+  "configVersion": 1
+}
